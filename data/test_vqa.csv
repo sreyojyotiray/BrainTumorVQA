@@ -1,0 +1,789 @@
+image_path,question,answer
+glioma/image(1).jpg,Identify the tumor class.,glioma
+glioma/image(1).jpg,Is there evidence of a tumor?,yes
+glioma/image(10).jpg,What tumor type is visible?,glioma
+glioma/image(10).jpg,Any tumor present?,yes
+glioma/image(100).jpg,Which tumor subtype is present?,glioma
+glioma/image(100).jpg,Is there evidence of a tumor?,yes
+glioma/image(11).jpg,What tumor type is visible?,glioma
+glioma/image(11).jpg,Is there evidence of a tumor?,yes
+glioma/image(12).jpg,Identify the tumor class.,glioma
+glioma/image(12).jpg,Is there evidence of a tumor?,yes
+glioma/image(13).jpg,Identify the tumor class.,glioma
+glioma/image(13).jpg,Any tumor present?,yes
+glioma/image(14).jpg,Identify the tumor class.,glioma
+glioma/image(14).jpg,Is there evidence of a tumor?,yes
+glioma/image(15).jpg,Identify the tumor class.,glioma
+glioma/image(15).jpg,Does the scan show a tumor?,yes
+glioma/image(16).jpg,What tumor type is visible?,glioma
+glioma/image(16).jpg,Is there evidence of a tumor?,yes
+glioma/image(17).jpg,What tumor type is visible?,glioma
+glioma/image(17).jpg,Is there evidence of a tumor?,yes
+glioma/image(18).jpg,What tumor type is visible?,glioma
+glioma/image(18).jpg,Any tumor present?,yes
+glioma/image(19).jpg,Identify the tumor class.,glioma
+glioma/image(19).jpg,Is there evidence of a tumor?,yes
+glioma/image(2).jpg,Identify the tumor class.,glioma
+glioma/image(2).jpg,Is there evidence of a tumor?,yes
+glioma/image(20).jpg,Identify the tumor class.,glioma
+glioma/image(20).jpg,Any tumor present?,yes
+glioma/image(21).jpg,Identify the tumor class.,glioma
+glioma/image(21).jpg,Any tumor present?,yes
+glioma/image(22).jpg,Which tumor subtype is present?,glioma
+glioma/image(22).jpg,Is there evidence of a tumor?,yes
+glioma/image(23).jpg,Which tumor subtype is present?,glioma
+glioma/image(23).jpg,Any tumor present?,yes
+glioma/image(24).jpg,Which tumor subtype is present?,glioma
+glioma/image(24).jpg,Is there evidence of a tumor?,yes
+glioma/image(25).jpg,What tumor type is visible?,glioma
+glioma/image(25).jpg,Any tumor present?,yes
+glioma/image(26).jpg,Which tumor subtype is present?,glioma
+glioma/image(26).jpg,Does the scan show a tumor?,yes
+glioma/image(27).jpg,Which tumor subtype is present?,glioma
+glioma/image(27).jpg,Is there evidence of a tumor?,yes
+glioma/image(28).jpg,What tumor type is visible?,glioma
+glioma/image(28).jpg,Does the scan show a tumor?,yes
+glioma/image(29).jpg,What tumor type is visible?,glioma
+glioma/image(29).jpg,Is there evidence of a tumor?,yes
+glioma/image(3).jpg,Which tumor subtype is present?,glioma
+glioma/image(3).jpg,Is there evidence of a tumor?,yes
+glioma/image(30).jpg,Which tumor subtype is present?,glioma
+glioma/image(30).jpg,Does the scan show a tumor?,yes
+glioma/image(31).jpg,Identify the tumor class.,glioma
+glioma/image(31).jpg,Does the scan show a tumor?,yes
+glioma/image(32).jpg,What tumor type is visible?,glioma
+glioma/image(32).jpg,Any tumor present?,yes
+glioma/image(33).jpg,Which tumor subtype is present?,glioma
+glioma/image(33).jpg,Any tumor present?,yes
+glioma/image(34).jpg,What tumor type is visible?,glioma
+glioma/image(34).jpg,Does the scan show a tumor?,yes
+glioma/image(35).jpg,What tumor type is visible?,glioma
+glioma/image(35).jpg,Any tumor present?,yes
+glioma/image(36).jpg,Which tumor subtype is present?,glioma
+glioma/image(36).jpg,Any tumor present?,yes
+glioma/image(37).jpg,Identify the tumor class.,glioma
+glioma/image(37).jpg,Does the scan show a tumor?,yes
+glioma/image(38).jpg,Identify the tumor class.,glioma
+glioma/image(38).jpg,Is there evidence of a tumor?,yes
+glioma/image(39).jpg,Identify the tumor class.,glioma
+glioma/image(39).jpg,Is there evidence of a tumor?,yes
+glioma/image(4).jpg,What tumor type is visible?,glioma
+glioma/image(4).jpg,Any tumor present?,yes
+glioma/image(40).jpg,What tumor type is visible?,glioma
+glioma/image(40).jpg,Does the scan show a tumor?,yes
+glioma/image(41).jpg,What tumor type is visible?,glioma
+glioma/image(41).jpg,Is there evidence of a tumor?,yes
+glioma/image(42).jpg,What tumor type is visible?,glioma
+glioma/image(42).jpg,Does the scan show a tumor?,yes
+glioma/image(43).jpg,Which tumor subtype is present?,glioma
+glioma/image(43).jpg,Does the scan show a tumor?,yes
+glioma/image(44).jpg,Identify the tumor class.,glioma
+glioma/image(44).jpg,Does the scan show a tumor?,yes
+glioma/image(45).jpg,What tumor type is visible?,glioma
+glioma/image(45).jpg,Does the scan show a tumor?,yes
+glioma/image(46).jpg,Which tumor subtype is present?,glioma
+glioma/image(46).jpg,Is there evidence of a tumor?,yes
+glioma/image(47).jpg,Identify the tumor class.,glioma
+glioma/image(47).jpg,Does the scan show a tumor?,yes
+glioma/image(48).jpg,Identify the tumor class.,glioma
+glioma/image(48).jpg,Any tumor present?,yes
+glioma/image(49).jpg,Identify the tumor class.,glioma
+glioma/image(49).jpg,Is there evidence of a tumor?,yes
+glioma/image(5).jpg,Identify the tumor class.,glioma
+glioma/image(5).jpg,Any tumor present?,yes
+glioma/image(50).jpg,What tumor type is visible?,glioma
+glioma/image(50).jpg,Any tumor present?,yes
+glioma/image(51).jpg,Identify the tumor class.,glioma
+glioma/image(51).jpg,Is there evidence of a tumor?,yes
+glioma/image(52).jpg,What tumor type is visible?,glioma
+glioma/image(52).jpg,Does the scan show a tumor?,yes
+glioma/image(53).jpg,Which tumor subtype is present?,glioma
+glioma/image(53).jpg,Does the scan show a tumor?,yes
+glioma/image(54).jpg,Identify the tumor class.,glioma
+glioma/image(54).jpg,Any tumor present?,yes
+glioma/image(55).jpg,Identify the tumor class.,glioma
+glioma/image(55).jpg,Is there evidence of a tumor?,yes
+glioma/image(56).jpg,Identify the tumor class.,glioma
+glioma/image(56).jpg,Does the scan show a tumor?,yes
+glioma/image(57).jpg,What tumor type is visible?,glioma
+glioma/image(57).jpg,Is there evidence of a tumor?,yes
+glioma/image(58).jpg,What tumor type is visible?,glioma
+glioma/image(58).jpg,Does the scan show a tumor?,yes
+glioma/image(59).jpg,Which tumor subtype is present?,glioma
+glioma/image(59).jpg,Does the scan show a tumor?,yes
+glioma/image(6).jpg,What tumor type is visible?,glioma
+glioma/image(6).jpg,Is there evidence of a tumor?,yes
+glioma/image(60).jpg,Identify the tumor class.,glioma
+glioma/image(60).jpg,Any tumor present?,yes
+glioma/image(61).jpg,Which tumor subtype is present?,glioma
+glioma/image(61).jpg,Is there evidence of a tumor?,yes
+glioma/image(62).jpg,Identify the tumor class.,glioma
+glioma/image(62).jpg,Does the scan show a tumor?,yes
+glioma/image(63).jpg,Which tumor subtype is present?,glioma
+glioma/image(63).jpg,Any tumor present?,yes
+glioma/image(64).jpg,Which tumor subtype is present?,glioma
+glioma/image(64).jpg,Is there evidence of a tumor?,yes
+glioma/image(65).jpg,Which tumor subtype is present?,glioma
+glioma/image(65).jpg,Is there evidence of a tumor?,yes
+glioma/image(66).jpg,What tumor type is visible?,glioma
+glioma/image(66).jpg,Any tumor present?,yes
+glioma/image(67).jpg,Identify the tumor class.,glioma
+glioma/image(67).jpg,Any tumor present?,yes
+glioma/image(68).jpg,Which tumor subtype is present?,glioma
+glioma/image(68).jpg,Any tumor present?,yes
+glioma/image(69).jpg,Identify the tumor class.,glioma
+glioma/image(69).jpg,Does the scan show a tumor?,yes
+glioma/image(7).jpg,Identify the tumor class.,glioma
+glioma/image(7).jpg,Does the scan show a tumor?,yes
+glioma/image(70).jpg,Which tumor subtype is present?,glioma
+glioma/image(70).jpg,Is there evidence of a tumor?,yes
+glioma/image(71).jpg,What tumor type is visible?,glioma
+glioma/image(71).jpg,Any tumor present?,yes
+glioma/image(72).jpg,Which tumor subtype is present?,glioma
+glioma/image(72).jpg,Is there evidence of a tumor?,yes
+glioma/image(73).jpg,What tumor type is visible?,glioma
+glioma/image(73).jpg,Is there evidence of a tumor?,yes
+glioma/image(74).jpg,What tumor type is visible?,glioma
+glioma/image(74).jpg,Any tumor present?,yes
+glioma/image(75).jpg,What tumor type is visible?,glioma
+glioma/image(75).jpg,Any tumor present?,yes
+glioma/image(76).jpg,Which tumor subtype is present?,glioma
+glioma/image(76).jpg,Any tumor present?,yes
+glioma/image(77).jpg,What tumor type is visible?,glioma
+glioma/image(77).jpg,Does the scan show a tumor?,yes
+glioma/image(78).jpg,Which tumor subtype is present?,glioma
+glioma/image(78).jpg,Any tumor present?,yes
+glioma/image(79).jpg,Which tumor subtype is present?,glioma
+glioma/image(79).jpg,Any tumor present?,yes
+glioma/image(8).jpg,Which tumor subtype is present?,glioma
+glioma/image(8).jpg,Any tumor present?,yes
+glioma/image(80).jpg,What tumor type is visible?,glioma
+glioma/image(80).jpg,Any tumor present?,yes
+glioma/image(81).jpg,Identify the tumor class.,glioma
+glioma/image(81).jpg,Is there evidence of a tumor?,yes
+glioma/image(82).jpg,Identify the tumor class.,glioma
+glioma/image(82).jpg,Any tumor present?,yes
+glioma/image(83).jpg,Which tumor subtype is present?,glioma
+glioma/image(83).jpg,Any tumor present?,yes
+glioma/image(84).jpg,Which tumor subtype is present?,glioma
+glioma/image(84).jpg,Is there evidence of a tumor?,yes
+glioma/image(85).jpg,Which tumor subtype is present?,glioma
+glioma/image(85).jpg,Does the scan show a tumor?,yes
+glioma/image(86).jpg,What tumor type is visible?,glioma
+glioma/image(86).jpg,Does the scan show a tumor?,yes
+glioma/image(87).jpg,What tumor type is visible?,glioma
+glioma/image(87).jpg,Any tumor present?,yes
+glioma/image(88).jpg,Identify the tumor class.,glioma
+glioma/image(88).jpg,Does the scan show a tumor?,yes
+glioma/image(89).jpg,Identify the tumor class.,glioma
+glioma/image(89).jpg,Is there evidence of a tumor?,yes
+glioma/image(9).jpg,Identify the tumor class.,glioma
+glioma/image(9).jpg,Is there evidence of a tumor?,yes
+glioma/image(90).jpg,Identify the tumor class.,glioma
+glioma/image(90).jpg,Does the scan show a tumor?,yes
+glioma/image(91).jpg,Identify the tumor class.,glioma
+glioma/image(91).jpg,Any tumor present?,yes
+glioma/image(92).jpg,Identify the tumor class.,glioma
+glioma/image(92).jpg,Is there evidence of a tumor?,yes
+glioma/image(93).jpg,What tumor type is visible?,glioma
+glioma/image(93).jpg,Does the scan show a tumor?,yes
+glioma/image(94).jpg,What tumor type is visible?,glioma
+glioma/image(94).jpg,Any tumor present?,yes
+glioma/image(95).jpg,Identify the tumor class.,glioma
+glioma/image(95).jpg,Is there evidence of a tumor?,yes
+glioma/image(97).jpg,Identify the tumor class.,glioma
+glioma/image(97).jpg,Does the scan show a tumor?,yes
+glioma/image(98).jpg,Which tumor subtype is present?,glioma
+glioma/image(98).jpg,Is there evidence of a tumor?,yes
+glioma/image(99).jpg,What tumor type is visible?,glioma
+glioma/image(99).jpg,Does the scan show a tumor?,yes
+glioma/image.jpg,Which tumor subtype is present?,glioma
+glioma/image.jpg,Is there evidence of a tumor?,yes
+meningioma/image(1).jpg,What tumor type is visible?,meningioma
+meningioma/image(1).jpg,Is there evidence of a tumor?,yes
+meningioma/image(10).jpg,Identify the tumor class.,meningioma
+meningioma/image(10).jpg,Is there evidence of a tumor?,yes
+meningioma/image(100).jpg,What tumor type is visible?,meningioma
+meningioma/image(100).jpg,Any tumor present?,yes
+meningioma/image(102).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(102).jpg,Is there evidence of a tumor?,yes
+meningioma/image(106).jpg,Identify the tumor class.,meningioma
+meningioma/image(106).jpg,Is there evidence of a tumor?,yes
+meningioma/image(107).jpg,What tumor type is visible?,meningioma
+meningioma/image(107).jpg,Any tumor present?,yes
+meningioma/image(109).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(109).jpg,Any tumor present?,yes
+meningioma/image(11).jpg,What tumor type is visible?,meningioma
+meningioma/image(11).jpg,Does the scan show a tumor?,yes
+meningioma/image(112).jpg,Identify the tumor class.,meningioma
+meningioma/image(112).jpg,Any tumor present?,yes
+meningioma/image(113).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(113).jpg,Is there evidence of a tumor?,yes
+meningioma/image(118).jpg,Identify the tumor class.,meningioma
+meningioma/image(118).jpg,Any tumor present?,yes
+meningioma/image(12).jpg,Identify the tumor class.,meningioma
+meningioma/image(12).jpg,Is there evidence of a tumor?,yes
+meningioma/image(120).jpg,Identify the tumor class.,meningioma
+meningioma/image(120).jpg,Does the scan show a tumor?,yes
+meningioma/image(121).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(121).jpg,Any tumor present?,yes
+meningioma/image(123).jpg,Identify the tumor class.,meningioma
+meningioma/image(123).jpg,Does the scan show a tumor?,yes
+meningioma/image(124).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(124).jpg,Any tumor present?,yes
+meningioma/image(125).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(125).jpg,Is there evidence of a tumor?,yes
+meningioma/image(126).jpg,What tumor type is visible?,meningioma
+meningioma/image(126).jpg,Is there evidence of a tumor?,yes
+meningioma/image(127).jpg,What tumor type is visible?,meningioma
+meningioma/image(127).jpg,Does the scan show a tumor?,yes
+meningioma/image(13).jpg,What tumor type is visible?,meningioma
+meningioma/image(13).jpg,Any tumor present?,yes
+meningioma/image(14).jpg,Identify the tumor class.,meningioma
+meningioma/image(14).jpg,Is there evidence of a tumor?,yes
+meningioma/image(15).jpg,Identify the tumor class.,meningioma
+meningioma/image(15).jpg,Is there evidence of a tumor?,yes
+meningioma/image(16).jpg,What tumor type is visible?,meningioma
+meningioma/image(16).jpg,Is there evidence of a tumor?,yes
+meningioma/image(17).jpg,Identify the tumor class.,meningioma
+meningioma/image(17).jpg,Any tumor present?,yes
+meningioma/image(18).jpg,What tumor type is visible?,meningioma
+meningioma/image(18).jpg,Is there evidence of a tumor?,yes
+meningioma/image(19).jpg,What tumor type is visible?,meningioma
+meningioma/image(19).jpg,Is there evidence of a tumor?,yes
+meningioma/image(2).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(2).jpg,Is there evidence of a tumor?,yes
+meningioma/image(20).jpg,Identify the tumor class.,meningioma
+meningioma/image(20).jpg,Is there evidence of a tumor?,yes
+meningioma/image(21).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(21).jpg,Any tumor present?,yes
+meningioma/image(22).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(22).jpg,Is there evidence of a tumor?,yes
+meningioma/image(23).jpg,Identify the tumor class.,meningioma
+meningioma/image(23).jpg,Is there evidence of a tumor?,yes
+meningioma/image(24).jpg,Identify the tumor class.,meningioma
+meningioma/image(24).jpg,Any tumor present?,yes
+meningioma/image(25).jpg,Identify the tumor class.,meningioma
+meningioma/image(25).jpg,Does the scan show a tumor?,yes
+meningioma/image(26).jpg,What tumor type is visible?,meningioma
+meningioma/image(26).jpg,Does the scan show a tumor?,yes
+meningioma/image(27).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(27).jpg,Is there evidence of a tumor?,yes
+meningioma/image(28).jpg,What tumor type is visible?,meningioma
+meningioma/image(28).jpg,Is there evidence of a tumor?,yes
+meningioma/image(29).jpg,Identify the tumor class.,meningioma
+meningioma/image(29).jpg,Does the scan show a tumor?,yes
+meningioma/image(3).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(3).jpg,Does the scan show a tumor?,yes
+meningioma/image(30).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(30).jpg,Does the scan show a tumor?,yes
+meningioma/image(31).jpg,Identify the tumor class.,meningioma
+meningioma/image(31).jpg,Is there evidence of a tumor?,yes
+meningioma/image(32).jpg,Identify the tumor class.,meningioma
+meningioma/image(32).jpg,Any tumor present?,yes
+meningioma/image(33).jpg,Identify the tumor class.,meningioma
+meningioma/image(33).jpg,Is there evidence of a tumor?,yes
+meningioma/image(34).jpg,What tumor type is visible?,meningioma
+meningioma/image(34).jpg,Does the scan show a tumor?,yes
+meningioma/image(35).jpg,Identify the tumor class.,meningioma
+meningioma/image(35).jpg,Does the scan show a tumor?,yes
+meningioma/image(36).jpg,What tumor type is visible?,meningioma
+meningioma/image(36).jpg,Is there evidence of a tumor?,yes
+meningioma/image(37).jpg,What tumor type is visible?,meningioma
+meningioma/image(37).jpg,Is there evidence of a tumor?,yes
+meningioma/image(38).jpg,Identify the tumor class.,meningioma
+meningioma/image(38).jpg,Does the scan show a tumor?,yes
+meningioma/image(39).jpg,What tumor type is visible?,meningioma
+meningioma/image(39).jpg,Does the scan show a tumor?,yes
+meningioma/image(4).jpg,What tumor type is visible?,meningioma
+meningioma/image(4).jpg,Does the scan show a tumor?,yes
+meningioma/image(40).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(40).jpg,Is there evidence of a tumor?,yes
+meningioma/image(41).jpg,What tumor type is visible?,meningioma
+meningioma/image(41).jpg,Does the scan show a tumor?,yes
+meningioma/image(42).jpg,Identify the tumor class.,meningioma
+meningioma/image(42).jpg,Is there evidence of a tumor?,yes
+meningioma/image(43).jpg,What tumor type is visible?,meningioma
+meningioma/image(43).jpg,Any tumor present?,yes
+meningioma/image(44).jpg,Identify the tumor class.,meningioma
+meningioma/image(44).jpg,Is there evidence of a tumor?,yes
+meningioma/image(45).jpg,What tumor type is visible?,meningioma
+meningioma/image(45).jpg,Is there evidence of a tumor?,yes
+meningioma/image(46).jpg,What tumor type is visible?,meningioma
+meningioma/image(46).jpg,Does the scan show a tumor?,yes
+meningioma/image(47).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(47).jpg,Does the scan show a tumor?,yes
+meningioma/image(48).jpg,What tumor type is visible?,meningioma
+meningioma/image(48).jpg,Does the scan show a tumor?,yes
+meningioma/image(49).jpg,What tumor type is visible?,meningioma
+meningioma/image(49).jpg,Is there evidence of a tumor?,yes
+meningioma/image(5).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(5).jpg,Is there evidence of a tumor?,yes
+meningioma/image(50).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(50).jpg,Does the scan show a tumor?,yes
+meningioma/image(51).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(51).jpg,Does the scan show a tumor?,yes
+meningioma/image(52).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(52).jpg,Any tumor present?,yes
+meningioma/image(53).jpg,Identify the tumor class.,meningioma
+meningioma/image(53).jpg,Any tumor present?,yes
+meningioma/image(54).jpg,Identify the tumor class.,meningioma
+meningioma/image(54).jpg,Any tumor present?,yes
+meningioma/image(55).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(55).jpg,Is there evidence of a tumor?,yes
+meningioma/image(56).jpg,What tumor type is visible?,meningioma
+meningioma/image(56).jpg,Does the scan show a tumor?,yes
+meningioma/image(57).jpg,What tumor type is visible?,meningioma
+meningioma/image(57).jpg,Is there evidence of a tumor?,yes
+meningioma/image(58).jpg,Identify the tumor class.,meningioma
+meningioma/image(58).jpg,Any tumor present?,yes
+meningioma/image(59).jpg,Identify the tumor class.,meningioma
+meningioma/image(59).jpg,Is there evidence of a tumor?,yes
+meningioma/image(6).jpg,Identify the tumor class.,meningioma
+meningioma/image(6).jpg,Does the scan show a tumor?,yes
+meningioma/image(60).jpg,What tumor type is visible?,meningioma
+meningioma/image(60).jpg,Is there evidence of a tumor?,yes
+meningioma/image(61).jpg,Identify the tumor class.,meningioma
+meningioma/image(61).jpg,Does the scan show a tumor?,yes
+meningioma/image(62).jpg,Identify the tumor class.,meningioma
+meningioma/image(62).jpg,Any tumor present?,yes
+meningioma/image(63).jpg,What tumor type is visible?,meningioma
+meningioma/image(63).jpg,Is there evidence of a tumor?,yes
+meningioma/image(64).jpg,Identify the tumor class.,meningioma
+meningioma/image(64).jpg,Is there evidence of a tumor?,yes
+meningioma/image(65).jpg,What tumor type is visible?,meningioma
+meningioma/image(65).jpg,Is there evidence of a tumor?,yes
+meningioma/image(66).jpg,Identify the tumor class.,meningioma
+meningioma/image(66).jpg,Is there evidence of a tumor?,yes
+meningioma/image(67).jpg,Identify the tumor class.,meningioma
+meningioma/image(67).jpg,Is there evidence of a tumor?,yes
+meningioma/image(68).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(68).jpg,Is there evidence of a tumor?,yes
+meningioma/image(69).jpg,Identify the tumor class.,meningioma
+meningioma/image(69).jpg,Is there evidence of a tumor?,yes
+meningioma/image(7).jpg,Identify the tumor class.,meningioma
+meningioma/image(7).jpg,Any tumor present?,yes
+meningioma/image(70).jpg,What tumor type is visible?,meningioma
+meningioma/image(70).jpg,Any tumor present?,yes
+meningioma/image(71).jpg,What tumor type is visible?,meningioma
+meningioma/image(71).jpg,Does the scan show a tumor?,yes
+meningioma/image(72).jpg,Identify the tumor class.,meningioma
+meningioma/image(72).jpg,Any tumor present?,yes
+meningioma/image(73).jpg,Identify the tumor class.,meningioma
+meningioma/image(73).jpg,Any tumor present?,yes
+meningioma/image(74).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(74).jpg,Does the scan show a tumor?,yes
+meningioma/image(75).jpg,What tumor type is visible?,meningioma
+meningioma/image(75).jpg,Any tumor present?,yes
+meningioma/image(76).jpg,Identify the tumor class.,meningioma
+meningioma/image(76).jpg,Does the scan show a tumor?,yes
+meningioma/image(77).jpg,What tumor type is visible?,meningioma
+meningioma/image(77).jpg,Does the scan show a tumor?,yes
+meningioma/image(78).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(78).jpg,Is there evidence of a tumor?,yes
+meningioma/image(79).jpg,Identify the tumor class.,meningioma
+meningioma/image(79).jpg,Any tumor present?,yes
+meningioma/image(8).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(8).jpg,Does the scan show a tumor?,yes
+meningioma/image(80).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(80).jpg,Is there evidence of a tumor?,yes
+meningioma/image(81).jpg,What tumor type is visible?,meningioma
+meningioma/image(81).jpg,Does the scan show a tumor?,yes
+meningioma/image(82).jpg,Identify the tumor class.,meningioma
+meningioma/image(82).jpg,Any tumor present?,yes
+meningioma/image(83).jpg,What tumor type is visible?,meningioma
+meningioma/image(83).jpg,Is there evidence of a tumor?,yes
+meningioma/image(84).jpg,Identify the tumor class.,meningioma
+meningioma/image(84).jpg,Is there evidence of a tumor?,yes
+meningioma/image(85).jpg,Identify the tumor class.,meningioma
+meningioma/image(85).jpg,Does the scan show a tumor?,yes
+meningioma/image(86).jpg,What tumor type is visible?,meningioma
+meningioma/image(86).jpg,Does the scan show a tumor?,yes
+meningioma/image(87).jpg,What tumor type is visible?,meningioma
+meningioma/image(87).jpg,Is there evidence of a tumor?,yes
+meningioma/image(88).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(88).jpg,Does the scan show a tumor?,yes
+meningioma/image(89).jpg,What tumor type is visible?,meningioma
+meningioma/image(89).jpg,Does the scan show a tumor?,yes
+meningioma/image(9).jpg,Identify the tumor class.,meningioma
+meningioma/image(9).jpg,Any tumor present?,yes
+meningioma/image(90).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(90).jpg,Any tumor present?,yes
+meningioma/image(91).jpg,Identify the tumor class.,meningioma
+meningioma/image(91).jpg,Any tumor present?,yes
+meningioma/image(92).jpg,What tumor type is visible?,meningioma
+meningioma/image(92).jpg,Any tumor present?,yes
+meningioma/image(93).jpg,Identify the tumor class.,meningioma
+meningioma/image(93).jpg,Does the scan show a tumor?,yes
+meningioma/image(94).jpg,Identify the tumor class.,meningioma
+meningioma/image(94).jpg,Is there evidence of a tumor?,yes
+meningioma/image(95).jpg,What tumor type is visible?,meningioma
+meningioma/image(95).jpg,Does the scan show a tumor?,yes
+meningioma/image(96).jpg,What tumor type is visible?,meningioma
+meningioma/image(96).jpg,Is there evidence of a tumor?,yes
+meningioma/image(97).jpg,Identify the tumor class.,meningioma
+meningioma/image(97).jpg,Any tumor present?,yes
+meningioma/image(98).jpg,What tumor type is visible?,meningioma
+meningioma/image(98).jpg,Does the scan show a tumor?,yes
+meningioma/image(99).jpg,Which tumor subtype is present?,meningioma
+meningioma/image(99).jpg,Any tumor present?,yes
+meningioma/image.jpg,What tumor type is visible?,meningioma
+meningioma/image.jpg,Any tumor present?,yes
+no_tumor/image(1).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(1).jpg,Is there evidence of a tumor?,no
+no_tumor/image(10).jpg,Identify the tumor class.,no tumor
+no_tumor/image(10).jpg,Any tumor present?,no
+no_tumor/image(100).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(100).jpg,Any tumor present?,no
+no_tumor/image(101).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(101).jpg,Does the scan show a tumor?,no
+no_tumor/image(102).jpg,What tumor type is visible?,no tumor
+no_tumor/image(102).jpg,Is there evidence of a tumor?,no
+no_tumor/image(103).jpg,Identify the tumor class.,no tumor
+no_tumor/image(103).jpg,Does the scan show a tumor?,no
+no_tumor/image(104).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(104).jpg,Is there evidence of a tumor?,no
+no_tumor/image(11).jpg,What tumor type is visible?,no tumor
+no_tumor/image(11).jpg,Does the scan show a tumor?,no
+no_tumor/image(12).jpg,What tumor type is visible?,no tumor
+no_tumor/image(12).jpg,Any tumor present?,no
+no_tumor/image(13).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(13).jpg,Is there evidence of a tumor?,no
+no_tumor/image(14).jpg,Identify the tumor class.,no tumor
+no_tumor/image(14).jpg,Does the scan show a tumor?,no
+no_tumor/image(15).jpg,Identify the tumor class.,no tumor
+no_tumor/image(15).jpg,Any tumor present?,no
+no_tumor/image(16).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(16).jpg,Any tumor present?,no
+no_tumor/image(17).jpg,What tumor type is visible?,no tumor
+no_tumor/image(17).jpg,Is there evidence of a tumor?,no
+no_tumor/image(18).jpg,What tumor type is visible?,no tumor
+no_tumor/image(18).jpg,Any tumor present?,no
+no_tumor/image(19).jpg,What tumor type is visible?,no tumor
+no_tumor/image(19).jpg,Any tumor present?,no
+no_tumor/image(2).jpg,What tumor type is visible?,no tumor
+no_tumor/image(2).jpg,Does the scan show a tumor?,no
+no_tumor/image(20).jpg,Identify the tumor class.,no tumor
+no_tumor/image(20).jpg,Any tumor present?,no
+no_tumor/image(21).jpg,What tumor type is visible?,no tumor
+no_tumor/image(21).jpg,Does the scan show a tumor?,no
+no_tumor/image(22).jpg,What tumor type is visible?,no tumor
+no_tumor/image(22).jpg,Is there evidence of a tumor?,no
+no_tumor/image(23).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(23).jpg,Does the scan show a tumor?,no
+no_tumor/image(24).jpg,What tumor type is visible?,no tumor
+no_tumor/image(24).jpg,Does the scan show a tumor?,no
+no_tumor/image(25).jpg,What tumor type is visible?,no tumor
+no_tumor/image(25).jpg,Any tumor present?,no
+no_tumor/image(26).jpg,What tumor type is visible?,no tumor
+no_tumor/image(26).jpg,Any tumor present?,no
+no_tumor/image(27).jpg,What tumor type is visible?,no tumor
+no_tumor/image(27).jpg,Does the scan show a tumor?,no
+no_tumor/image(28).jpg,Identify the tumor class.,no tumor
+no_tumor/image(28).jpg,Does the scan show a tumor?,no
+no_tumor/image(29).jpg,Identify the tumor class.,no tumor
+no_tumor/image(29).jpg,Any tumor present?,no
+no_tumor/image(3).jpg,What tumor type is visible?,no tumor
+no_tumor/image(3).jpg,Is there evidence of a tumor?,no
+no_tumor/image(30).jpg,What tumor type is visible?,no tumor
+no_tumor/image(30).jpg,Is there evidence of a tumor?,no
+no_tumor/image(31).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(31).jpg,Is there evidence of a tumor?,no
+no_tumor/image(32).jpg,What tumor type is visible?,no tumor
+no_tumor/image(32).jpg,Any tumor present?,no
+no_tumor/image(33).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(33).jpg,Does the scan show a tumor?,no
+no_tumor/image(34).jpg,Identify the tumor class.,no tumor
+no_tumor/image(34).jpg,Any tumor present?,no
+no_tumor/image(35).jpg,What tumor type is visible?,no tumor
+no_tumor/image(35).jpg,Does the scan show a tumor?,no
+no_tumor/image(36).jpg,What tumor type is visible?,no tumor
+no_tumor/image(36).jpg,Any tumor present?,no
+no_tumor/image(37).jpg,What tumor type is visible?,no tumor
+no_tumor/image(37).jpg,Does the scan show a tumor?,no
+no_tumor/image(38).jpg,What tumor type is visible?,no tumor
+no_tumor/image(38).jpg,Does the scan show a tumor?,no
+no_tumor/image(39).jpg,What tumor type is visible?,no tumor
+no_tumor/image(39).jpg,Is there evidence of a tumor?,no
+no_tumor/image(4).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(4).jpg,Does the scan show a tumor?,no
+no_tumor/image(40).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(40).jpg,Is there evidence of a tumor?,no
+no_tumor/image(41).jpg,What tumor type is visible?,no tumor
+no_tumor/image(41).jpg,Is there evidence of a tumor?,no
+no_tumor/image(42).jpg,Identify the tumor class.,no tumor
+no_tumor/image(42).jpg,Is there evidence of a tumor?,no
+no_tumor/image(43).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(43).jpg,Does the scan show a tumor?,no
+no_tumor/image(44).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(44).jpg,Is there evidence of a tumor?,no
+no_tumor/image(45).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(45).jpg,Does the scan show a tumor?,no
+no_tumor/image(46).jpg,Identify the tumor class.,no tumor
+no_tumor/image(46).jpg,Any tumor present?,no
+no_tumor/image(47).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(47).jpg,Any tumor present?,no
+no_tumor/image(48).jpg,Identify the tumor class.,no tumor
+no_tumor/image(48).jpg,Does the scan show a tumor?,no
+no_tumor/image(49).jpg,What tumor type is visible?,no tumor
+no_tumor/image(49).jpg,Is there evidence of a tumor?,no
+no_tumor/image(5).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(5).jpg,Is there evidence of a tumor?,no
+no_tumor/image(50).jpg,Identify the tumor class.,no tumor
+no_tumor/image(50).jpg,Does the scan show a tumor?,no
+no_tumor/image(51).jpg,What tumor type is visible?,no tumor
+no_tumor/image(51).jpg,Is there evidence of a tumor?,no
+no_tumor/image(52).jpg,Identify the tumor class.,no tumor
+no_tumor/image(52).jpg,Does the scan show a tumor?,no
+no_tumor/image(53).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(53).jpg,Any tumor present?,no
+no_tumor/image(54).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(54).jpg,Does the scan show a tumor?,no
+no_tumor/image(55).jpg,Identify the tumor class.,no tumor
+no_tumor/image(55).jpg,Any tumor present?,no
+no_tumor/image(56).jpg,What tumor type is visible?,no tumor
+no_tumor/image(56).jpg,Does the scan show a tumor?,no
+no_tumor/image(57).jpg,Identify the tumor class.,no tumor
+no_tumor/image(57).jpg,Is there evidence of a tumor?,no
+no_tumor/image(58).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(58).jpg,Is there evidence of a tumor?,no
+no_tumor/image(59).jpg,Identify the tumor class.,no tumor
+no_tumor/image(59).jpg,Does the scan show a tumor?,no
+no_tumor/image(6).jpg,What tumor type is visible?,no tumor
+no_tumor/image(6).jpg,Any tumor present?,no
+no_tumor/image(60).jpg,Identify the tumor class.,no tumor
+no_tumor/image(60).jpg,Any tumor present?,no
+no_tumor/image(61).jpg,Identify the tumor class.,no tumor
+no_tumor/image(61).jpg,Any tumor present?,no
+no_tumor/image(62).jpg,Identify the tumor class.,no tumor
+no_tumor/image(62).jpg,Any tumor present?,no
+no_tumor/image(63).jpg,What tumor type is visible?,no tumor
+no_tumor/image(63).jpg,Does the scan show a tumor?,no
+no_tumor/image(64).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(64).jpg,Is there evidence of a tumor?,no
+no_tumor/image(65).jpg,Identify the tumor class.,no tumor
+no_tumor/image(65).jpg,Does the scan show a tumor?,no
+no_tumor/image(66).jpg,Identify the tumor class.,no tumor
+no_tumor/image(66).jpg,Does the scan show a tumor?,no
+no_tumor/image(67).jpg,Identify the tumor class.,no tumor
+no_tumor/image(67).jpg,Is there evidence of a tumor?,no
+no_tumor/image(68).jpg,Identify the tumor class.,no tumor
+no_tumor/image(68).jpg,Does the scan show a tumor?,no
+no_tumor/image(69).jpg,Identify the tumor class.,no tumor
+no_tumor/image(69).jpg,Does the scan show a tumor?,no
+no_tumor/image(7).jpg,Identify the tumor class.,no tumor
+no_tumor/image(7).jpg,Does the scan show a tumor?,no
+no_tumor/image(70).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(70).jpg,Does the scan show a tumor?,no
+no_tumor/image(71).jpg,Identify the tumor class.,no tumor
+no_tumor/image(71).jpg,Does the scan show a tumor?,no
+no_tumor/image(72).jpg,Identify the tumor class.,no tumor
+no_tumor/image(72).jpg,Is there evidence of a tumor?,no
+no_tumor/image(73).jpg,What tumor type is visible?,no tumor
+no_tumor/image(73).jpg,Does the scan show a tumor?,no
+no_tumor/image(74).jpg,Identify the tumor class.,no tumor
+no_tumor/image(74).jpg,Does the scan show a tumor?,no
+no_tumor/image(75).jpg,Identify the tumor class.,no tumor
+no_tumor/image(75).jpg,Any tumor present?,no
+no_tumor/image(76).jpg,What tumor type is visible?,no tumor
+no_tumor/image(76).jpg,Any tumor present?,no
+no_tumor/image(77).jpg,Identify the tumor class.,no tumor
+no_tumor/image(77).jpg,Does the scan show a tumor?,no
+no_tumor/image(78).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(78).jpg,Any tumor present?,no
+no_tumor/image(79).jpg,What tumor type is visible?,no tumor
+no_tumor/image(79).jpg,Does the scan show a tumor?,no
+no_tumor/image(8).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(8).jpg,Is there evidence of a tumor?,no
+no_tumor/image(80).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(80).jpg,Any tumor present?,no
+no_tumor/image(81).jpg,Identify the tumor class.,no tumor
+no_tumor/image(81).jpg,Any tumor present?,no
+no_tumor/image(82).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(82).jpg,Does the scan show a tumor?,no
+no_tumor/image(83).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(83).jpg,Does the scan show a tumor?,no
+no_tumor/image(84).jpg,Identify the tumor class.,no tumor
+no_tumor/image(84).jpg,Is there evidence of a tumor?,no
+no_tumor/image(85).jpg,Identify the tumor class.,no tumor
+no_tumor/image(85).jpg,Does the scan show a tumor?,no
+no_tumor/image(86).jpg,Identify the tumor class.,no tumor
+no_tumor/image(86).jpg,Is there evidence of a tumor?,no
+no_tumor/image(87).jpg,Identify the tumor class.,no tumor
+no_tumor/image(87).jpg,Is there evidence of a tumor?,no
+no_tumor/image(88).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(88).jpg,Any tumor present?,no
+no_tumor/image(89).jpg,Identify the tumor class.,no tumor
+no_tumor/image(89).jpg,Any tumor present?,no
+no_tumor/image(9).jpg,Identify the tumor class.,no tumor
+no_tumor/image(9).jpg,Does the scan show a tumor?,no
+no_tumor/image(90).jpg,What tumor type is visible?,no tumor
+no_tumor/image(90).jpg,Is there evidence of a tumor?,no
+no_tumor/image(91).jpg,Identify the tumor class.,no tumor
+no_tumor/image(91).jpg,Does the scan show a tumor?,no
+no_tumor/image(92).jpg,What tumor type is visible?,no tumor
+no_tumor/image(92).jpg,Is there evidence of a tumor?,no
+no_tumor/image(93).jpg,What tumor type is visible?,no tumor
+no_tumor/image(93).jpg,Is there evidence of a tumor?,no
+no_tumor/image(94).jpg,What tumor type is visible?,no tumor
+no_tumor/image(94).jpg,Is there evidence of a tumor?,no
+no_tumor/image(95).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(95).jpg,Any tumor present?,no
+no_tumor/image(96).jpg,What tumor type is visible?,no tumor
+no_tumor/image(96).jpg,Does the scan show a tumor?,no
+no_tumor/image(97).jpg,Which tumor subtype is present?,no tumor
+no_tumor/image(97).jpg,Any tumor present?,no
+no_tumor/image(98).jpg,Identify the tumor class.,no tumor
+no_tumor/image(98).jpg,Is there evidence of a tumor?,no
+no_tumor/image(99).jpg,Identify the tumor class.,no tumor
+no_tumor/image(99).jpg,Any tumor present?,no
+no_tumor/image.jpg,Which tumor subtype is present?,no tumor
+no_tumor/image.jpg,Does the scan show a tumor?,no
+pituitary/image(1).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(1).jpg,Is there evidence of a tumor?,yes
+pituitary/image(10).jpg,What tumor type is visible?,pituitary
+pituitary/image(10).jpg,Any tumor present?,yes
+pituitary/image(11).jpg,Identify the tumor class.,pituitary
+pituitary/image(11).jpg,Is there evidence of a tumor?,yes
+pituitary/image(13).jpg,What tumor type is visible?,pituitary
+pituitary/image(13).jpg,Does the scan show a tumor?,yes
+pituitary/image(15).jpg,What tumor type is visible?,pituitary
+pituitary/image(15).jpg,Is there evidence of a tumor?,yes
+pituitary/image(18).jpg,Identify the tumor class.,pituitary
+pituitary/image(18).jpg,Any tumor present?,yes
+pituitary/image(19).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(19).jpg,Is there evidence of a tumor?,yes
+pituitary/image(2).jpg,Identify the tumor class.,pituitary
+pituitary/image(2).jpg,Is there evidence of a tumor?,yes
+pituitary/image(20).jpg,What tumor type is visible?,pituitary
+pituitary/image(20).jpg,Does the scan show a tumor?,yes
+pituitary/image(21).jpg,What tumor type is visible?,pituitary
+pituitary/image(21).jpg,Does the scan show a tumor?,yes
+pituitary/image(22).jpg,Identify the tumor class.,pituitary
+pituitary/image(22).jpg,Any tumor present?,yes
+pituitary/image(23).jpg,Identify the tumor class.,pituitary
+pituitary/image(23).jpg,Any tumor present?,yes
+pituitary/image(27).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(27).jpg,Does the scan show a tumor?,yes
+pituitary/image(28).jpg,Identify the tumor class.,pituitary
+pituitary/image(28).jpg,Any tumor present?,yes
+pituitary/image(3).jpg,Identify the tumor class.,pituitary
+pituitary/image(3).jpg,Does the scan show a tumor?,yes
+pituitary/image(30).jpg,Identify the tumor class.,pituitary
+pituitary/image(30).jpg,Does the scan show a tumor?,yes
+pituitary/image(31).jpg,What tumor type is visible?,pituitary
+pituitary/image(31).jpg,Any tumor present?,yes
+pituitary/image(34).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(34).jpg,Does the scan show a tumor?,yes
+pituitary/image(35).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(35).jpg,Is there evidence of a tumor?,yes
+pituitary/image(36).jpg,Identify the tumor class.,pituitary
+pituitary/image(36).jpg,Does the scan show a tumor?,yes
+pituitary/image(37).jpg,Identify the tumor class.,pituitary
+pituitary/image(37).jpg,Does the scan show a tumor?,yes
+pituitary/image(38).jpg,Identify the tumor class.,pituitary
+pituitary/image(38).jpg,Is there evidence of a tumor?,yes
+pituitary/image(41).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(41).jpg,Does the scan show a tumor?,yes
+pituitary/image(42).jpg,What tumor type is visible?,pituitary
+pituitary/image(42).jpg,Any tumor present?,yes
+pituitary/image(43).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(43).jpg,Is there evidence of a tumor?,yes
+pituitary/image(44).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(44).jpg,Does the scan show a tumor?,yes
+pituitary/image(45).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(45).jpg,Any tumor present?,yes
+pituitary/image(46).jpg,What tumor type is visible?,pituitary
+pituitary/image(46).jpg,Is there evidence of a tumor?,yes
+pituitary/image(47).jpg,What tumor type is visible?,pituitary
+pituitary/image(47).jpg,Is there evidence of a tumor?,yes
+pituitary/image(48).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(48).jpg,Any tumor present?,yes
+pituitary/image(49).jpg,What tumor type is visible?,pituitary
+pituitary/image(49).jpg,Any tumor present?,yes
+pituitary/image(5).jpg,What tumor type is visible?,pituitary
+pituitary/image(5).jpg,Is there evidence of a tumor?,yes
+pituitary/image(51).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(51).jpg,Does the scan show a tumor?,yes
+pituitary/image(52).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(52).jpg,Any tumor present?,yes
+pituitary/image(53).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(53).jpg,Does the scan show a tumor?,yes
+pituitary/image(54).jpg,What tumor type is visible?,pituitary
+pituitary/image(54).jpg,Is there evidence of a tumor?,yes
+pituitary/image(55).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(55).jpg,Does the scan show a tumor?,yes
+pituitary/image(56).jpg,Identify the tumor class.,pituitary
+pituitary/image(56).jpg,Any tumor present?,yes
+pituitary/image(57).jpg,What tumor type is visible?,pituitary
+pituitary/image(57).jpg,Any tumor present?,yes
+pituitary/image(6).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(6).jpg,Does the scan show a tumor?,yes
+pituitary/image(60).jpg,What tumor type is visible?,pituitary
+pituitary/image(60).jpg,Does the scan show a tumor?,yes
+pituitary/image(61).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(61).jpg,Does the scan show a tumor?,yes
+pituitary/image(63).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(63).jpg,Any tumor present?,yes
+pituitary/image(64).jpg,Identify the tumor class.,pituitary
+pituitary/image(64).jpg,Any tumor present?,yes
+pituitary/image(65).jpg,Identify the tumor class.,pituitary
+pituitary/image(65).jpg,Any tumor present?,yes
+pituitary/image(66).jpg,What tumor type is visible?,pituitary
+pituitary/image(66).jpg,Does the scan show a tumor?,yes
+pituitary/image(67).jpg,What tumor type is visible?,pituitary
+pituitary/image(67).jpg,Does the scan show a tumor?,yes
+pituitary/image(68).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(68).jpg,Does the scan show a tumor?,yes
+pituitary/image(69).jpg,What tumor type is visible?,pituitary
+pituitary/image(69).jpg,Does the scan show a tumor?,yes
+pituitary/image(7).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(7).jpg,Any tumor present?,yes
+pituitary/image(70).jpg,Identify the tumor class.,pituitary
+pituitary/image(70).jpg,Does the scan show a tumor?,yes
+pituitary/image(73).jpg,Identify the tumor class.,pituitary
+pituitary/image(73).jpg,Is there evidence of a tumor?,yes
+pituitary/image(76).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(76).jpg,Is there evidence of a tumor?,yes
+pituitary/image(77).jpg,Identify the tumor class.,pituitary
+pituitary/image(77).jpg,Any tumor present?,yes
+pituitary/image(78).jpg,What tumor type is visible?,pituitary
+pituitary/image(78).jpg,Does the scan show a tumor?,yes
+pituitary/image(79).jpg,Identify the tumor class.,pituitary
+pituitary/image(79).jpg,Any tumor present?,yes
+pituitary/image(8).jpg,Identify the tumor class.,pituitary
+pituitary/image(8).jpg,Is there evidence of a tumor?,yes
+pituitary/image(81).jpg,What tumor type is visible?,pituitary
+pituitary/image(81).jpg,Any tumor present?,yes
+pituitary/image(82).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(82).jpg,Is there evidence of a tumor?,yes
+pituitary/image(85).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(85).jpg,Is there evidence of a tumor?,yes
+pituitary/image(86).jpg,What tumor type is visible?,pituitary
+pituitary/image(86).jpg,Does the scan show a tumor?,yes
+pituitary/image(87).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(87).jpg,Does the scan show a tumor?,yes
+pituitary/image(88).jpg,What tumor type is visible?,pituitary
+pituitary/image(88).jpg,Does the scan show a tumor?,yes
+pituitary/image(89).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(89).jpg,Does the scan show a tumor?,yes
+pituitary/image(90).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(90).jpg,Does the scan show a tumor?,yes
+pituitary/image(91).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(91).jpg,Does the scan show a tumor?,yes
+pituitary/image(92).jpg,What tumor type is visible?,pituitary
+pituitary/image(92).jpg,Does the scan show a tumor?,yes
+pituitary/image(93).jpg,What tumor type is visible?,pituitary
+pituitary/image(93).jpg,Any tumor present?,yes
+pituitary/image(94).jpg,Identify the tumor class.,pituitary
+pituitary/image(94).jpg,Is there evidence of a tumor?,yes
+pituitary/image(95).jpg,Which tumor subtype is present?,pituitary
+pituitary/image(95).jpg,Is there evidence of a tumor?,yes
+pituitary/image(96).jpg,Identify the tumor class.,pituitary
+pituitary/image(96).jpg,Is there evidence of a tumor?,yes
+pituitary/image(97).jpg,Identify the tumor class.,pituitary
+pituitary/image(97).jpg,Is there evidence of a tumor?,yes
+pituitary/image(98).jpg,What tumor type is visible?,pituitary
+pituitary/image(98).jpg,Is there evidence of a tumor?,yes
+pituitary/image.jpg,What tumor type is visible?,pituitary
+pituitary/image.jpg,Is there evidence of a tumor?,yes

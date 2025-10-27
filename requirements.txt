@@ -1,0 +1,52 @@
+# Core
+torch>=2.3.0
+torchvision>=0.18.0
+
+# Modeling
+transformers>=4.42.0
+accelerate>=0.32.0
+bitsandbytes>=0.43.0; platform_system != 'Windows'  # optional, CUDA-only
+
+# Vision backbones
+# timm provides ViT/DeiT and utilities
+# NOTE: some ViT weights download at runtime
+# If behind a firewall, pre-download in a setup script
+# and set HF_HOME/TORCH_HOME
+
+# ViT / DeiT
+# (Tip: pin if you need exact reproducibility)
+timm>=1.0.7
+
+# Data / Utils
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+Pillow>=10.2.0
+opencv-python>=4.9.0.80
+pyyaml>=6.0.1
+omegaconf>=2.3.0
+tqdm>=4.66.0
+
+# NLP extras
+sentencepiece>=0.1.99
+protobuf>=4.25.0
+
+# Evaluation and datasets (optional but useful)
+datasets>=2.20.0
+evaluate>=0.4.2
+
+# App
+streamlit>=1.35.0
+
+# Visualization (optional)
+matplotlib>=3.8.0
+
+# Similarity / ANN (optional)
+faiss-cpu>=1.8.0; platform_machine != 'aarch64'  # skip on ARM if needed
+
+# Reproducibility (optional)
+python-dotenv>=1.0.1
+
+# NOTE:
+# - For CUDA, install the matching torch build from https://pytorch.org/get-started/locally/
+# - On Windows, skip bitsandbytes or install via WSL/conda with CUDA.

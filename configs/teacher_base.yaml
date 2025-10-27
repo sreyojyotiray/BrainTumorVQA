@@ -1,0 +1,27 @@
+data:
+  vqa_csv: data/vqa.csv
+  image_root: data/images
+  train_split: 0.9   # 90% train / 10% validation
+
+vision:
+  image_size: 224    # input resolution for ViT
+
+text:
+  model_name: emilyalsentzer/Bio_ClinicalBERT
+  proj_dim: 768
+  freeze: false
+  max_len: 64
+
+model:
+  num_classes: 7
+  use_span: false
+  label_vocab: [glioma, meningioma, pituitary, "no tumor", yes, no, "not applicable"]
+
+training:
+  seed: 42
+  batch_size: 16
+  num_workers: 2
+  lr: 3.0e-4
+  weight_decay: 0.01
+  epochs: 10
+  output_dir: checkpoints/teacher_base

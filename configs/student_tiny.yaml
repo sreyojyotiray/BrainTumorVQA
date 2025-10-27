@@ -1,0 +1,36 @@
+data:
+  vqa_csv: data/vqa.csv
+  image_root: data/images
+  train_split: 0.9   # 90% train / 10% validation
+
+vision:
+  image_size: 224    # smaller input size if needed
+
+text:
+  model_name: emilyalsentzer/Bio_ClinicalBERT
+  proj_dim: 768
+  freeze: true       # freeze text encoder for efficiency
+  max_len: 64
+
+model:
+  num_classes: 7
+  use_span: false
+  label_vocab: [glioma, meningioma, pituitary, "no tumor", yes, no, "not applicable"]
+
+loss:
+  ce: 1.0
+  kl: 1.0
+  feat: 0.1
+  temperature: 2.0
+
+distill:
+  teacher_ckpt: checkpoints/teacher_base/best.ckpt
+
+training:
+  seed: 42
+  batch_size: 32
+  num_workers: 2
+  lr: 3.0e-4
+  weight_decay: 0.01
+  epochs: 10
+  output_dir: checkpoints/student_tiny

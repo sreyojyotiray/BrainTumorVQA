@@ -1,0 +1,575 @@
+image_path,question,answer
+pituitary/p (586).jpg,What tumor type is visible?,pituitary
+pituitary/p (586).jpg,Does the scan show a tumor?,yes
+pituitary/p (587).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (587).jpg,Does the scan show a tumor?,yes
+pituitary/p (588).jpg,Identify the tumor class.,pituitary
+pituitary/p (588).jpg,Does the scan show a tumor?,yes
+pituitary/p (589).jpg,Identify the tumor class.,pituitary
+pituitary/p (589).jpg,Is there evidence of a tumor?,yes
+pituitary/p (59).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (59).jpg,Does the scan show a tumor?,yes
+pituitary/p (590).jpg,What tumor type is visible?,pituitary
+pituitary/p (590).jpg,Is there evidence of a tumor?,yes
+pituitary/p (591).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (591).jpg,Does the scan show a tumor?,yes
+pituitary/p (592).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (592).jpg,Does the scan show a tumor?,yes
+pituitary/p (593).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (593).jpg,Any tumor present?,yes
+pituitary/p (594).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (594).jpg,Does the scan show a tumor?,yes
+pituitary/p (595).jpg,Identify the tumor class.,pituitary
+pituitary/p (595).jpg,Is there evidence of a tumor?,yes
+pituitary/p (596).jpg,What tumor type is visible?,pituitary
+pituitary/p (596).jpg,Is there evidence of a tumor?,yes
+pituitary/p (597).jpg,Identify the tumor class.,pituitary
+pituitary/p (597).jpg,Any tumor present?,yes
+pituitary/p (598).jpg,What tumor type is visible?,pituitary
+pituitary/p (598).jpg,Is there evidence of a tumor?,yes
+pituitary/p (599).jpg,What tumor type is visible?,pituitary
+pituitary/p (599).jpg,Does the scan show a tumor?,yes
+pituitary/p (6).jpg,Identify the tumor class.,pituitary
+pituitary/p (6).jpg,Does the scan show a tumor?,yes
+pituitary/p (60).jpg,Identify the tumor class.,pituitary
+pituitary/p (60).jpg,Any tumor present?,yes
+pituitary/p (600).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (600).jpg,Is there evidence of a tumor?,yes
+pituitary/p (601).jpg,Identify the tumor class.,pituitary
+pituitary/p (601).jpg,Does the scan show a tumor?,yes
+pituitary/p (602).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (602).jpg,Any tumor present?,yes
+pituitary/p (603).jpg,What tumor type is visible?,pituitary
+pituitary/p (603).jpg,Any tumor present?,yes
+pituitary/p (604).jpg,Identify the tumor class.,pituitary
+pituitary/p (604).jpg,Is there evidence of a tumor?,yes
+pituitary/p (605).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (605).jpg,Does the scan show a tumor?,yes
+pituitary/p (606).jpg,What tumor type is visible?,pituitary
+pituitary/p (606).jpg,Does the scan show a tumor?,yes
+pituitary/p (607).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (607).jpg,Is there evidence of a tumor?,yes
+pituitary/p (608).jpg,What tumor type is visible?,pituitary
+pituitary/p (608).jpg,Does the scan show a tumor?,yes
+pituitary/p (609).jpg,Identify the tumor class.,pituitary
+pituitary/p (609).jpg,Does the scan show a tumor?,yes
+pituitary/p (61).jpg,What tumor type is visible?,pituitary
+pituitary/p (61).jpg,Any tumor present?,yes
+pituitary/p (610).jpg,Identify the tumor class.,pituitary
+pituitary/p (610).jpg,Any tumor present?,yes
+pituitary/p (611).jpg,Identify the tumor class.,pituitary
+pituitary/p (611).jpg,Any tumor present?,yes
+pituitary/p (612).jpg,Identify the tumor class.,pituitary
+pituitary/p (612).jpg,Any tumor present?,yes
+pituitary/p (613).jpg,What tumor type is visible?,pituitary
+pituitary/p (613).jpg,Any tumor present?,yes
+pituitary/p (614).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (614).jpg,Any tumor present?,yes
+pituitary/p (615).jpg,Identify the tumor class.,pituitary
+pituitary/p (615).jpg,Any tumor present?,yes
+pituitary/p (616).jpg,Identify the tumor class.,pituitary
+pituitary/p (616).jpg,Any tumor present?,yes
+pituitary/p (617).jpg,What tumor type is visible?,pituitary
+pituitary/p (617).jpg,Does the scan show a tumor?,yes
+pituitary/p (618).jpg,Identify the tumor class.,pituitary
+pituitary/p (618).jpg,Any tumor present?,yes
+pituitary/p (619).jpg,What tumor type is visible?,pituitary
+pituitary/p (619).jpg,Does the scan show a tumor?,yes
+pituitary/p (62).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (62).jpg,Any tumor present?,yes
+pituitary/p (620).jpg,Identify the tumor class.,pituitary
+pituitary/p (620).jpg,Any tumor present?,yes
+pituitary/p (621).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (621).jpg,Is there evidence of a tumor?,yes
+pituitary/p (622).jpg,Identify the tumor class.,pituitary
+pituitary/p (622).jpg,Any tumor present?,yes
+pituitary/p (623).jpg,What tumor type is visible?,pituitary
+pituitary/p (623).jpg,Is there evidence of a tumor?,yes
+pituitary/p (624).jpg,Identify the tumor class.,pituitary
+pituitary/p (624).jpg,Is there evidence of a tumor?,yes
+pituitary/p (625).jpg,Identify the tumor class.,pituitary
+pituitary/p (625).jpg,Does the scan show a tumor?,yes
+pituitary/p (626).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (626).jpg,Is there evidence of a tumor?,yes
+pituitary/p (627).jpg,What tumor type is visible?,pituitary
+pituitary/p (627).jpg,Does the scan show a tumor?,yes
+pituitary/p (628).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (628).jpg,Is there evidence of a tumor?,yes
+pituitary/p (629).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (629).jpg,Does the scan show a tumor?,yes
+pituitary/p (63).jpg,What tumor type is visible?,pituitary
+pituitary/p (63).jpg,Any tumor present?,yes
+pituitary/p (630).jpg,What tumor type is visible?,pituitary
+pituitary/p (630).jpg,Any tumor present?,yes
+pituitary/p (631).jpg,Identify the tumor class.,pituitary
+pituitary/p (631).jpg,Does the scan show a tumor?,yes
+pituitary/p (632).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (632).jpg,Is there evidence of a tumor?,yes
+pituitary/p (633).jpg,What tumor type is visible?,pituitary
+pituitary/p (633).jpg,Does the scan show a tumor?,yes
+pituitary/p (634).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (634).jpg,Any tumor present?,yes
+pituitary/p (635).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (635).jpg,Is there evidence of a tumor?,yes
+pituitary/p (636).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (636).jpg,Does the scan show a tumor?,yes
+pituitary/p (637).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (637).jpg,Is there evidence of a tumor?,yes
+pituitary/p (638).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (638).jpg,Any tumor present?,yes
+pituitary/p (639).jpg,Identify the tumor class.,pituitary
+pituitary/p (639).jpg,Is there evidence of a tumor?,yes
+pituitary/p (64).jpg,What tumor type is visible?,pituitary
+pituitary/p (64).jpg,Does the scan show a tumor?,yes
+pituitary/p (640).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (640).jpg,Is there evidence of a tumor?,yes
+pituitary/p (641).jpg,Identify the tumor class.,pituitary
+pituitary/p (641).jpg,Any tumor present?,yes
+pituitary/p (642).jpg,What tumor type is visible?,pituitary
+pituitary/p (642).jpg,Is there evidence of a tumor?,yes
+pituitary/p (643).jpg,Identify the tumor class.,pituitary
+pituitary/p (643).jpg,Any tumor present?,yes
+pituitary/p (644).jpg,Identify the tumor class.,pituitary
+pituitary/p (644).jpg,Does the scan show a tumor?,yes
+pituitary/p (645).jpg,Identify the tumor class.,pituitary
+pituitary/p (645).jpg,Any tumor present?,yes
+pituitary/p (646).jpg,What tumor type is visible?,pituitary
+pituitary/p (646).jpg,Any tumor present?,yes
+pituitary/p (647).jpg,Identify the tumor class.,pituitary
+pituitary/p (647).jpg,Does the scan show a tumor?,yes
+pituitary/p (648).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (648).jpg,Does the scan show a tumor?,yes
+pituitary/p (649).jpg,What tumor type is visible?,pituitary
+pituitary/p (649).jpg,Is there evidence of a tumor?,yes
+pituitary/p (65).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (65).jpg,Does the scan show a tumor?,yes
+pituitary/p (650).jpg,Identify the tumor class.,pituitary
+pituitary/p (650).jpg,Any tumor present?,yes
+pituitary/p (651).jpg,Identify the tumor class.,pituitary
+pituitary/p (651).jpg,Does the scan show a tumor?,yes
+pituitary/p (652).jpg,Identify the tumor class.,pituitary
+pituitary/p (652).jpg,Any tumor present?,yes
+pituitary/p (653).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (653).jpg,Any tumor present?,yes
+pituitary/p (654).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (654).jpg,Is there evidence of a tumor?,yes
+pituitary/p (655).jpg,What tumor type is visible?,pituitary
+pituitary/p (655).jpg,Any tumor present?,yes
+pituitary/p (656).jpg,What tumor type is visible?,pituitary
+pituitary/p (656).jpg,Is there evidence of a tumor?,yes
+pituitary/p (657).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (657).jpg,Does the scan show a tumor?,yes
+pituitary/p (658).jpg,Identify the tumor class.,pituitary
+pituitary/p (658).jpg,Does the scan show a tumor?,yes
+pituitary/p (659).jpg,Identify the tumor class.,pituitary
+pituitary/p (659).jpg,Any tumor present?,yes
+pituitary/p (66).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (66).jpg,Any tumor present?,yes
+pituitary/p (660).jpg,What tumor type is visible?,pituitary
+pituitary/p (660).jpg,Is there evidence of a tumor?,yes
+pituitary/p (661).jpg,What tumor type is visible?,pituitary
+pituitary/p (661).jpg,Does the scan show a tumor?,yes
+pituitary/p (662).jpg,What tumor type is visible?,pituitary
+pituitary/p (662).jpg,Any tumor present?,yes
+pituitary/p (663).jpg,Identify the tumor class.,pituitary
+pituitary/p (663).jpg,Any tumor present?,yes
+pituitary/p (664).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (664).jpg,Is there evidence of a tumor?,yes
+pituitary/p (665).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (665).jpg,Any tumor present?,yes
+pituitary/p (666).jpg,What tumor type is visible?,pituitary
+pituitary/p (666).jpg,Is there evidence of a tumor?,yes
+pituitary/p (667).jpg,What tumor type is visible?,pituitary
+pituitary/p (667).jpg,Does the scan show a tumor?,yes
+pituitary/p (668).jpg,What tumor type is visible?,pituitary
+pituitary/p (668).jpg,Does the scan show a tumor?,yes
+pituitary/p (669).jpg,What tumor type is visible?,pituitary
+pituitary/p (669).jpg,Any tumor present?,yes
+pituitary/p (67).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (67).jpg,Is there evidence of a tumor?,yes
+pituitary/p (670).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (670).jpg,Is there evidence of a tumor?,yes
+pituitary/p (671).jpg,Identify the tumor class.,pituitary
+pituitary/p (671).jpg,Any tumor present?,yes
+pituitary/p (672).jpg,Identify the tumor class.,pituitary
+pituitary/p (672).jpg,Is there evidence of a tumor?,yes
+pituitary/p (673).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (673).jpg,Does the scan show a tumor?,yes
+pituitary/p (674).jpg,Identify the tumor class.,pituitary
+pituitary/p (674).jpg,Any tumor present?,yes
+pituitary/p (675).jpg,Identify the tumor class.,pituitary
+pituitary/p (675).jpg,Is there evidence of a tumor?,yes
+pituitary/p (676).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (676).jpg,Is there evidence of a tumor?,yes
+pituitary/p (677).jpg,Identify the tumor class.,pituitary
+pituitary/p (677).jpg,Any tumor present?,yes
+pituitary/p (678).jpg,What tumor type is visible?,pituitary
+pituitary/p (678).jpg,Any tumor present?,yes
+pituitary/p (679).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (679).jpg,Any tumor present?,yes
+pituitary/p (68).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (68).jpg,Any tumor present?,yes
+pituitary/p (680).jpg,What tumor type is visible?,pituitary
+pituitary/p (680).jpg,Any tumor present?,yes
+pituitary/p (681).jpg,Identify the tumor class.,pituitary
+pituitary/p (681).jpg,Is there evidence of a tumor?,yes
+pituitary/p (682).jpg,Identify the tumor class.,pituitary
+pituitary/p (682).jpg,Is there evidence of a tumor?,yes
+pituitary/p (683).jpg,What tumor type is visible?,pituitary
+pituitary/p (683).jpg,Does the scan show a tumor?,yes
+pituitary/p (684).jpg,Identify the tumor class.,pituitary
+pituitary/p (684).jpg,Any tumor present?,yes
+pituitary/p (685).jpg,Identify the tumor class.,pituitary
+pituitary/p (685).jpg,Does the scan show a tumor?,yes
+pituitary/p (686).jpg,Identify the tumor class.,pituitary
+pituitary/p (686).jpg,Does the scan show a tumor?,yes
+pituitary/p (687).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (687).jpg,Any tumor present?,yes
+pituitary/p (688).jpg,Identify the tumor class.,pituitary
+pituitary/p (688).jpg,Is there evidence of a tumor?,yes
+pituitary/p (689).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (689).jpg,Does the scan show a tumor?,yes
+pituitary/p (69).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (69).jpg,Does the scan show a tumor?,yes
+pituitary/p (690).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (690).jpg,Is there evidence of a tumor?,yes
+pituitary/p (691).jpg,What tumor type is visible?,pituitary
+pituitary/p (691).jpg,Does the scan show a tumor?,yes
+pituitary/p (692).jpg,Identify the tumor class.,pituitary
+pituitary/p (692).jpg,Any tumor present?,yes
+pituitary/p (693).jpg,Identify the tumor class.,pituitary
+pituitary/p (693).jpg,Any tumor present?,yes
+pituitary/p (694).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (694).jpg,Any tumor present?,yes
+pituitary/p (695).jpg,Identify the tumor class.,pituitary
+pituitary/p (695).jpg,Does the scan show a tumor?,yes
+pituitary/p (696).jpg,Identify the tumor class.,pituitary
+pituitary/p (696).jpg,Any tumor present?,yes
+pituitary/p (697).jpg,Identify the tumor class.,pituitary
+pituitary/p (697).jpg,Any tumor present?,yes
+pituitary/p (698).jpg,What tumor type is visible?,pituitary
+pituitary/p (698).jpg,Is there evidence of a tumor?,yes
+pituitary/p (699).jpg,What tumor type is visible?,pituitary
+pituitary/p (699).jpg,Any tumor present?,yes
+pituitary/p (7).jpg,Identify the tumor class.,pituitary
+pituitary/p (7).jpg,Does the scan show a tumor?,yes
+pituitary/p (70).jpg,Identify the tumor class.,pituitary
+pituitary/p (70).jpg,Does the scan show a tumor?,yes
+pituitary/p (700).jpg,Identify the tumor class.,pituitary
+pituitary/p (700).jpg,Is there evidence of a tumor?,yes
+pituitary/p (701).jpg,Identify the tumor class.,pituitary
+pituitary/p (701).jpg,Any tumor present?,yes
+pituitary/p (702).jpg,What tumor type is visible?,pituitary
+pituitary/p (702).jpg,Any tumor present?,yes
+pituitary/p (703).jpg,Identify the tumor class.,pituitary
+pituitary/p (703).jpg,Any tumor present?,yes
+pituitary/p (704).jpg,Identify the tumor class.,pituitary
+pituitary/p (704).jpg,Does the scan show a tumor?,yes
+pituitary/p (705).jpg,Identify the tumor class.,pituitary
+pituitary/p (705).jpg,Is there evidence of a tumor?,yes
+pituitary/p (706).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (706).jpg,Any tumor present?,yes
+pituitary/p (707).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (707).jpg,Any tumor present?,yes
+pituitary/p (708).jpg,Identify the tumor class.,pituitary
+pituitary/p (708).jpg,Any tumor present?,yes
+pituitary/p (709).jpg,Identify the tumor class.,pituitary
+pituitary/p (709).jpg,Does the scan show a tumor?,yes
+pituitary/p (71).jpg,Identify the tumor class.,pituitary
+pituitary/p (71).jpg,Any tumor present?,yes
+pituitary/p (710).jpg,Identify the tumor class.,pituitary
+pituitary/p (710).jpg,Does the scan show a tumor?,yes
+pituitary/p (711).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (711).jpg,Is there evidence of a tumor?,yes
+pituitary/p (712).jpg,Identify the tumor class.,pituitary
+pituitary/p (712).jpg,Is there evidence of a tumor?,yes
+pituitary/p (713).jpg,What tumor type is visible?,pituitary
+pituitary/p (713).jpg,Does the scan show a tumor?,yes
+pituitary/p (714).jpg,What tumor type is visible?,pituitary
+pituitary/p (714).jpg,Is there evidence of a tumor?,yes
+pituitary/p (715).jpg,Identify the tumor class.,pituitary
+pituitary/p (715).jpg,Is there evidence of a tumor?,yes
+pituitary/p (716).jpg,What tumor type is visible?,pituitary
+pituitary/p (716).jpg,Does the scan show a tumor?,yes
+pituitary/p (717).jpg,What tumor type is visible?,pituitary
+pituitary/p (717).jpg,Does the scan show a tumor?,yes
+pituitary/p (718).jpg,Identify the tumor class.,pituitary
+pituitary/p (718).jpg,Does the scan show a tumor?,yes
+pituitary/p (719).jpg,What tumor type is visible?,pituitary
+pituitary/p (719).jpg,Is there evidence of a tumor?,yes
+pituitary/p (72).jpg,Identify the tumor class.,pituitary
+pituitary/p (72).jpg,Does the scan show a tumor?,yes
+pituitary/p (720).jpg,What tumor type is visible?,pituitary
+pituitary/p (720).jpg,Any tumor present?,yes
+pituitary/p (721).jpg,What tumor type is visible?,pituitary
+pituitary/p (721).jpg,Does the scan show a tumor?,yes
+pituitary/p (722).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (722).jpg,Is there evidence of a tumor?,yes
+pituitary/p (723).jpg,Identify the tumor class.,pituitary
+pituitary/p (723).jpg,Any tumor present?,yes
+pituitary/p (724).jpg,Identify the tumor class.,pituitary
+pituitary/p (724).jpg,Any tumor present?,yes
+pituitary/p (725).jpg,What tumor type is visible?,pituitary
+pituitary/p (725).jpg,Any tumor present?,yes
+pituitary/p (726).jpg,Identify the tumor class.,pituitary
+pituitary/p (726).jpg,Any tumor present?,yes
+pituitary/p (727).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (727).jpg,Is there evidence of a tumor?,yes
+pituitary/p (728).jpg,Identify the tumor class.,pituitary
+pituitary/p (728).jpg,Any tumor present?,yes
+pituitary/p (729).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (729).jpg,Any tumor present?,yes
+pituitary/p (73).jpg,Identify the tumor class.,pituitary
+pituitary/p (73).jpg,Is there evidence of a tumor?,yes
+pituitary/p (730).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (730).jpg,Does the scan show a tumor?,yes
+pituitary/p (731).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (731).jpg,Any tumor present?,yes
+pituitary/p (732).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (732).jpg,Any tumor present?,yes
+pituitary/p (733).jpg,What tumor type is visible?,pituitary
+pituitary/p (733).jpg,Is there evidence of a tumor?,yes
+pituitary/p (734).jpg,Identify the tumor class.,pituitary
+pituitary/p (734).jpg,Does the scan show a tumor?,yes
+pituitary/p (735).jpg,What tumor type is visible?,pituitary
+pituitary/p (735).jpg,Any tumor present?,yes
+pituitary/p (736).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (736).jpg,Is there evidence of a tumor?,yes
+pituitary/p (737).jpg,Identify the tumor class.,pituitary
+pituitary/p (737).jpg,Any tumor present?,yes
+pituitary/p (738).jpg,Identify the tumor class.,pituitary
+pituitary/p (738).jpg,Any tumor present?,yes
+pituitary/p (739).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (739).jpg,Any tumor present?,yes
+pituitary/p (74).jpg,Identify the tumor class.,pituitary
+pituitary/p (74).jpg,Any tumor present?,yes
+pituitary/p (740).jpg,Identify the tumor class.,pituitary
+pituitary/p (740).jpg,Is there evidence of a tumor?,yes
+pituitary/p (741).jpg,Identify the tumor class.,pituitary
+pituitary/p (741).jpg,Is there evidence of a tumor?,yes
+pituitary/p (742).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (742).jpg,Does the scan show a tumor?,yes
+pituitary/p (743).jpg,What tumor type is visible?,pituitary
+pituitary/p (743).jpg,Any tumor present?,yes
+pituitary/p (744).jpg,What tumor type is visible?,pituitary
+pituitary/p (744).jpg,Is there evidence of a tumor?,yes
+pituitary/p (745).jpg,What tumor type is visible?,pituitary
+pituitary/p (745).jpg,Any tumor present?,yes
+pituitary/p (746).jpg,Identify the tumor class.,pituitary
+pituitary/p (746).jpg,Is there evidence of a tumor?,yes
+pituitary/p (747).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (747).jpg,Is there evidence of a tumor?,yes
+pituitary/p (748).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (748).jpg,Does the scan show a tumor?,yes
+pituitary/p (749).jpg,Identify the tumor class.,pituitary
+pituitary/p (749).jpg,Does the scan show a tumor?,yes
+pituitary/p (75).jpg,What tumor type is visible?,pituitary
+pituitary/p (75).jpg,Is there evidence of a tumor?,yes
+pituitary/p (750).jpg,Identify the tumor class.,pituitary
+pituitary/p (750).jpg,Does the scan show a tumor?,yes
+pituitary/p (751).jpg,What tumor type is visible?,pituitary
+pituitary/p (751).jpg,Does the scan show a tumor?,yes
+pituitary/p (752).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (752).jpg,Any tumor present?,yes
+pituitary/p (753).jpg,What tumor type is visible?,pituitary
+pituitary/p (753).jpg,Is there evidence of a tumor?,yes
+pituitary/p (754).jpg,What tumor type is visible?,pituitary
+pituitary/p (754).jpg,Does the scan show a tumor?,yes
+pituitary/p (755).jpg,Identify the tumor class.,pituitary
+pituitary/p (755).jpg,Is there evidence of a tumor?,yes
+pituitary/p (756).jpg,Identify the tumor class.,pituitary
+pituitary/p (756).jpg,Any tumor present?,yes
+pituitary/p (757).jpg,Identify the tumor class.,pituitary
+pituitary/p (757).jpg,Does the scan show a tumor?,yes
+pituitary/p (758).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (758).jpg,Any tumor present?,yes
+pituitary/p (759).jpg,Identify the tumor class.,pituitary
+pituitary/p (759).jpg,Does the scan show a tumor?,yes
+pituitary/p (76).jpg,What tumor type is visible?,pituitary
+pituitary/p (76).jpg,Any tumor present?,yes
+pituitary/p (760).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (760).jpg,Any tumor present?,yes
+pituitary/p (761).jpg,What tumor type is visible?,pituitary
+pituitary/p (761).jpg,Is there evidence of a tumor?,yes
+pituitary/p (762).jpg,Identify the tumor class.,pituitary
+pituitary/p (762).jpg,Is there evidence of a tumor?,yes
+pituitary/p (763).jpg,Identify the tumor class.,pituitary
+pituitary/p (763).jpg,Is there evidence of a tumor?,yes
+pituitary/p (764).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (764).jpg,Any tumor present?,yes
+pituitary/p (765).jpg,Identify the tumor class.,pituitary
+pituitary/p (765).jpg,Does the scan show a tumor?,yes
+pituitary/p (766).jpg,What tumor type is visible?,pituitary
+pituitary/p (766).jpg,Does the scan show a tumor?,yes
+pituitary/p (767).jpg,What tumor type is visible?,pituitary
+pituitary/p (767).jpg,Is there evidence of a tumor?,yes
+pituitary/p (768).jpg,Identify the tumor class.,pituitary
+pituitary/p (768).jpg,Does the scan show a tumor?,yes
+pituitary/p (769).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (769).jpg,Does the scan show a tumor?,yes
+pituitary/p (77).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (77).jpg,Is there evidence of a tumor?,yes
+pituitary/p (770).jpg,Identify the tumor class.,pituitary
+pituitary/p (770).jpg,Any tumor present?,yes
+pituitary/p (771).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (771).jpg,Any tumor present?,yes
+pituitary/p (772).jpg,Identify the tumor class.,pituitary
+pituitary/p (772).jpg,Is there evidence of a tumor?,yes
+pituitary/p (773).jpg,What tumor type is visible?,pituitary
+pituitary/p (773).jpg,Any tumor present?,yes
+pituitary/p (774).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (774).jpg,Does the scan show a tumor?,yes
+pituitary/p (775).jpg,What tumor type is visible?,pituitary
+pituitary/p (775).jpg,Any tumor present?,yes
+pituitary/p (776).jpg,Identify the tumor class.,pituitary
+pituitary/p (776).jpg,Any tumor present?,yes
+pituitary/p (777).jpg,What tumor type is visible?,pituitary
+pituitary/p (777).jpg,Is there evidence of a tumor?,yes
+pituitary/p (778).jpg,Identify the tumor class.,pituitary
+pituitary/p (778).jpg,Does the scan show a tumor?,yes
+pituitary/p (779).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (779).jpg,Is there evidence of a tumor?,yes
+pituitary/p (78).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (78).jpg,Does the scan show a tumor?,yes
+pituitary/p (780).jpg,Identify the tumor class.,pituitary
+pituitary/p (780).jpg,Any tumor present?,yes
+pituitary/p (781).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (781).jpg,Is there evidence of a tumor?,yes
+pituitary/p (782).jpg,Identify the tumor class.,pituitary
+pituitary/p (782).jpg,Does the scan show a tumor?,yes
+pituitary/p (783).jpg,Identify the tumor class.,pituitary
+pituitary/p (783).jpg,Any tumor present?,yes
+pituitary/p (784).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (784).jpg,Does the scan show a tumor?,yes
+pituitary/p (785).jpg,What tumor type is visible?,pituitary
+pituitary/p (785).jpg,Does the scan show a tumor?,yes
+pituitary/p (786).jpg,Identify the tumor class.,pituitary
+pituitary/p (786).jpg,Is there evidence of a tumor?,yes
+pituitary/p (787).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (787).jpg,Any tumor present?,yes
+pituitary/p (788).jpg,What tumor type is visible?,pituitary
+pituitary/p (788).jpg,Is there evidence of a tumor?,yes
+pituitary/p (789).jpg,What tumor type is visible?,pituitary
+pituitary/p (789).jpg,Any tumor present?,yes
+pituitary/p (79).jpg,Identify the tumor class.,pituitary
+pituitary/p (79).jpg,Is there evidence of a tumor?,yes
+pituitary/p (790).jpg,Identify the tumor class.,pituitary
+pituitary/p (790).jpg,Is there evidence of a tumor?,yes
+pituitary/p (791).jpg,What tumor type is visible?,pituitary
+pituitary/p (791).jpg,Any tumor present?,yes
+pituitary/p (792).jpg,Identify the tumor class.,pituitary
+pituitary/p (792).jpg,Is there evidence of a tumor?,yes
+pituitary/p (793).jpg,Identify the tumor class.,pituitary
+pituitary/p (793).jpg,Does the scan show a tumor?,yes
+pituitary/p (794).jpg,What tumor type is visible?,pituitary
+pituitary/p (794).jpg,Is there evidence of a tumor?,yes
+pituitary/p (795).jpg,Identify the tumor class.,pituitary
+pituitary/p (795).jpg,Any tumor present?,yes
+pituitary/p (796).jpg,Identify the tumor class.,pituitary
+pituitary/p (796).jpg,Does the scan show a tumor?,yes
+pituitary/p (797).jpg,Identify the tumor class.,pituitary
+pituitary/p (797).jpg,Is there evidence of a tumor?,yes
+pituitary/p (798).jpg,Identify the tumor class.,pituitary
+pituitary/p (798).jpg,Any tumor present?,yes
+pituitary/p (799).jpg,What tumor type is visible?,pituitary
+pituitary/p (799).jpg,Is there evidence of a tumor?,yes
+pituitary/p (8).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (8).jpg,Any tumor present?,yes
+pituitary/p (80).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (80).jpg,Is there evidence of a tumor?,yes
+pituitary/p (800).jpg,What tumor type is visible?,pituitary
+pituitary/p (800).jpg,Is there evidence of a tumor?,yes
+pituitary/p (801).jpg,What tumor type is visible?,pituitary
+pituitary/p (801).jpg,Is there evidence of a tumor?,yes
+pituitary/p (802).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (802).jpg,Any tumor present?,yes
+pituitary/p (803).jpg,What tumor type is visible?,pituitary
+pituitary/p (803).jpg,Any tumor present?,yes
+pituitary/p (804).jpg,What tumor type is visible?,pituitary
+pituitary/p (804).jpg,Does the scan show a tumor?,yes
+pituitary/p (805).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (805).jpg,Does the scan show a tumor?,yes
+pituitary/p (806).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (806).jpg,Any tumor present?,yes
+pituitary/p (807).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (807).jpg,Does the scan show a tumor?,yes
+pituitary/p (808).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (808).jpg,Is there evidence of a tumor?,yes
+pituitary/p (809).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (809).jpg,Any tumor present?,yes
+pituitary/p (81).jpg,What tumor type is visible?,pituitary
+pituitary/p (81).jpg,Any tumor present?,yes
+pituitary/p (810).jpg,What tumor type is visible?,pituitary
+pituitary/p (810).jpg,Any tumor present?,yes
+pituitary/p (811).jpg,Identify the tumor class.,pituitary
+pituitary/p (811).jpg,Any tumor present?,yes
+pituitary/p (812).jpg,What tumor type is visible?,pituitary
+pituitary/p (812).jpg,Any tumor present?,yes
+pituitary/p (813).jpg,Identify the tumor class.,pituitary
+pituitary/p (813).jpg,Is there evidence of a tumor?,yes
+pituitary/p (814).jpg,Identify the tumor class.,pituitary
+pituitary/p (814).jpg,Is there evidence of a tumor?,yes
+pituitary/p (815).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (815).jpg,Any tumor present?,yes
+pituitary/p (816).jpg,What tumor type is visible?,pituitary
+pituitary/p (816).jpg,Does the scan show a tumor?,yes
+pituitary/p (817).jpg,Identify the tumor class.,pituitary
+pituitary/p (817).jpg,Does the scan show a tumor?,yes
+pituitary/p (818).jpg,Identify the tumor class.,pituitary
+pituitary/p (818).jpg,Is there evidence of a tumor?,yes
+pituitary/p (819).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (819).jpg,Does the scan show a tumor?,yes
+pituitary/p (82).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (82).jpg,Does the scan show a tumor?,yes
+pituitary/p (820).jpg,Identify the tumor class.,pituitary
+pituitary/p (820).jpg,Is there evidence of a tumor?,yes
+pituitary/p (821).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (821).jpg,Is there evidence of a tumor?,yes
+pituitary/p (822).jpg,Identify the tumor class.,pituitary
+pituitary/p (822).jpg,Is there evidence of a tumor?,yes
+pituitary/p (823).jpg,What tumor type is visible?,pituitary
+pituitary/p (823).jpg,Any tumor present?,yes
+pituitary/p (824).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (824).jpg,Any tumor present?,yes
+pituitary/p (825).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (825).jpg,Any tumor present?,yes
+pituitary/p (826).jpg,What tumor type is visible?,pituitary
+pituitary/p (826).jpg,Does the scan show a tumor?,yes
+pituitary/p (827).jpg,Identify the tumor class.,pituitary
+pituitary/p (827).jpg,Any tumor present?,yes
+pituitary/p (83).jpg,Identify the tumor class.,pituitary
+pituitary/p (83).jpg,Does the scan show a tumor?,yes
+pituitary/p (84).jpg,What tumor type is visible?,pituitary
+pituitary/p (84).jpg,Any tumor present?,yes
+pituitary/p (85).jpg,Identify the tumor class.,pituitary
+pituitary/p (85).jpg,Is there evidence of a tumor?,yes
+pituitary/p (86).jpg,What tumor type is visible?,pituitary
+pituitary/p (86).jpg,Is there evidence of a tumor?,yes
+pituitary/p (87).jpg,What tumor type is visible?,pituitary
+pituitary/p (87).jpg,Any tumor present?,yes
+pituitary/p (88).jpg,Identify the tumor class.,pituitary
+pituitary/p (88).jpg,Does the scan show a tumor?,yes
+pituitary/p (89).jpg,Identify the tumor class.,pituitary
+pituitary/p (89).jpg,Any tumor present?,yes
+pituitary/p (9).jpg,What tumor type is visible?,pituitary
+pituitary/p (9).jpg,Does the scan show a tumor?,yes
+pituitary/p (90).jpg,What tumor type is visible?,pituitary
+pituitary/p (90).jpg,Any tumor present?,yes
+pituitary/p (91).jpg,Identify the tumor class.,pituitary
+pituitary/p (91).jpg,Any tumor present?,yes
+pituitary/p (92).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (92).jpg,Is there evidence of a tumor?,yes
+pituitary/p (93).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (93).jpg,Any tumor present?,yes
+pituitary/p (94).jpg,Identify the tumor class.,pituitary
+pituitary/p (94).jpg,Is there evidence of a tumor?,yes
+pituitary/p (95).jpg,What tumor type is visible?,pituitary
+pituitary/p (95).jpg,Is there evidence of a tumor?,yes
+pituitary/p (96).jpg,What tumor type is visible?,pituitary
+pituitary/p (96).jpg,Any tumor present?,yes
+pituitary/p (97).jpg,Which tumor subtype is present?,pituitary
+pituitary/p (97).jpg,Is there evidence of a tumor?,yes
+pituitary/p (98).jpg,What tumor type is visible?,pituitary
+pituitary/p (98).jpg,Is there evidence of a tumor?,yes
+pituitary/p (99).jpg,Identify the tumor class.,pituitary
+pituitary/p (99).jpg,Any tumor present?,yes
